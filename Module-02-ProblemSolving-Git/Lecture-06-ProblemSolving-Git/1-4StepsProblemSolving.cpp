@@ -11,18 +11,18 @@ int main()
 {  // METHOD 1
 
     // Declaring Variable 
-     int number1;
-    int number2;
+     int num1;
+    int num2;
     int result;
 
     // taking input from the user
     cout<<"Enter your first number :";
-    cin>>number1;
+    cin>>num1;
     cout<<"Enter your second  number :";
-    cin>>number2;
+    cin>>num2;
 
     // Adding two numbers and storing it in a variable 
-    result =number1+number2;
+    result =num1+num2;
 
     // printing the result
 cout<<"The Additon of two numbers is: "<<result;  
@@ -30,16 +30,11 @@ cout<<"The Additon of two numbers is: "<<result;
 
     
    
-
-
-
 // Method 2
 
 // declaring variable 
     int number1;
     int number2;
-  
-   
   
     // taking input from the user
     cout<<"Enter your first number :";
