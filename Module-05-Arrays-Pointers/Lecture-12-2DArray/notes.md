@@ -1,8 +1,3 @@
----
-
-## 2. `Module-05-Arrays-Pointers/Lecture-12-2DArray/notes.md`
-
-```markdown
 # Lecture 12: 2D Arrays in C++
 
 A two-dimensional (2D) array organizes data in rows and columns, making it ideal for grids, tables, and matrices.
