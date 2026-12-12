@@ -1,7 +1,7 @@
 # Lecture 14: Mini Instagram — Complete CRUD Project
 
 ## 🎯 Project Overview
-This is the capstone project of the course. You will apply everything learned so far (Variables, Loops, Functions, Arrays, Pointers, Conditionals) to build a fully functional command-line application.
+This is a hands-on console project where you apply core C++ concepts (variables, loops, functions, arrays, pointers, and conditionals) to build a menu-driven command-line application.
 
 A **Mini Instagram** clone that runs in the terminal, using **CRUD** operations and basic authentication.
 
@@ -9,11 +9,11 @@ A **Mini Instagram** clone that runs in the terminal, using **CRUD** operations 
 
 ## 🧠 What You'll Learn
 - **CRUD Operations:** Create, Read, Update, Delete
-- Using **2D Arrays** to store user data
-- Using **Pointers** for data traversal
+- Using **2D Arrays** to store text/user data
+- Using **Pointers** for data traversal and manipulation
 - Menu-driven programming using `switch-case` and `do-while`
-- Login and Signup functionality
-- How real-world projects are structured
+- Login and Signup flow
+- Structuring a complete C++ program cleanly
 
 ---
 
@@ -33,20 +33,20 @@ A **Mini Instagram** clone that runs in the terminal, using **CRUD** operations 
 ---
 
 ## 💻 Code Structure
-*(The full source code is available in `main.cpp`)*
+*(The full source code is available in `MiniInstagram.cpp`)*
 
 The project uses:
-- `do-while` loop to keep the program running
-- `switch-case` for the menu options
+- `do-while` loop to keep the menu running
+- `switch-case` for handling menu options
 - `2D char arrays` to store names
 - `int arrays` to store ages
 
 ---
 
 ## 🏆 Why This Project Matters
-- **Portfolio Impact:** This is your first real project to add to GitHub.
-- **Interview Ready:** 90% of interviews will ask you to explain a project. You can explain how you built a CRUD system from scratch.
-- **Confidence:** Proves you can actually build things, not just write syntax.
+- **Portfolio Impact:** A practical project to showcase on GitHub.
+- **Interview Ready:** Helps you walk through how you structured data, menus, and CRUD logic from scratch.
+- **Confidence:** Bridges the gap between isolated syntax practice and building a full flow.
 
 ---
 
