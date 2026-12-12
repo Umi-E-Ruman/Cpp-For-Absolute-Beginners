@@ -1,35 +1,33 @@
-# Lecture 13: Pointers — Complete Guide
+# Lecture 13: Pointers & References in C++
 
-## 🎯 What You'll Learn
-- What is a pointer?
-- Memory addresses and Hexadecimal overview
-- Address-of (`&`) and Dereference (`*`) operators
-- Null pointers
-- Pointers and Arrays
-- Pointer Arithmetic
-- Pass by Value vs Pass by Reference
+A pointer is a variable that stores the memory address of another variable.
 
----
+## 🎯 Key Concepts
+- **Address-of (`&`) & Dereference (`*`):** `&var` gets the memory address of `var`; `*ptr` accesses or modifies the value stored at the address held by `ptr`.
+- **Pointers with Arrays:** Array names relate closely to base addresses, allowing pointer access across elements.
+- **Constant Pointers (`int* const`):** Once initialized to point to an address, the pointer itself cannot be reassigned to another address.
+- **Pointer Arithmetic:** Incrementing/decrementing a pointer (`ptr++`, `ptr + i`) moves by `sizeof(data_type)` bytes rather than a single raw byte.
+- **Pass by Reference (`&` parameter):** Creates an alias to the original variable so changes inside the function directly update the caller's variable.
 
-## 📍 What is a Pointer?
-A pointer is a special variable that **stores the memory address** of another variable. 
-Instead of holding a value (like `10` or `"Hello"`), it holds the location where that value lives in the computer's memory.
-
-Think of it like a **house address**. The pointer is the piece of paper with the address written on it, not the house itself.
-
----
-
-## 🔍 Memory Addresses
-Every variable in C++ lives at a specific memory address.
-- We use the **Address-of operator (`&`)** to get the memory address of a variable.
-- We use the **Dereference operator (`*`)** to get the value stored at that address.
-
-### Example:
+## 💻 Example (Pointer & Reference Modification)
 ```cpp
-int age = 18;
-int* ptr = &age; // 'ptr' now holds the memory address of 'age'
+#include <iostream>
+using namespace std;
 
-cout << age;     // Output: 18
-cout << &age;    // Output: 0x7bfe14 (Example memory address)
-cout << ptr;     // Output: 0x7bfe14 (Same address)
-cout << *ptr;    // Output: 18 (Value at that address)
+void updateByPointer(int* p) {
+    if (p != nullptr) {
+        *p = 100;
+    }
+}
+
+void updateByReference(int& ref) {
+    ref = 200;
+}
+
+int main() {
+    int x = 10;
+    updateByPointer(&x);
+    updateByReference(x);
+    cout << x << endl;
+    return 0;
+}
